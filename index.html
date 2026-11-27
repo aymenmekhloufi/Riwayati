@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="روايتي — مكتبتك العربية لاكتشاف الروايات والقصص.">
+  <title>روايتي | مكتبتك العربية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="روايتي الصفحة الرئيسية"><span class="brand-mark">ر</span><span>روايتي</span></a>
+    <nav class="nav-links">
+      <a href="#home" class="nav-link active">الرئيسية</a>
+      <a href="#library" class="nav-link">المكتبة</a>
+      <a href="#about" class="nav-link">عن الموقع</a>
+    </nav>
+    <button class="favorites-top" id="favoritesToggle" aria-label="عرض المفضلة"><span>♡</span><span>مفضلتي</span><b id="favCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> مساحتك الهادئة لعالم الحكايات</div>
+        <h1>كل رواية…<br><em>بابٌ إلى عالم آخر.</em></h1>
+        <p>اكتشف حكايات تأخذك بعيدًا، تعرّف على كتّابك المفضلين، واختر روايتك القادمة من مكتبتنا العربية.</p>
+        <a class="primary-btn" href="#library">اكتشف المكتبة <span>←</span></a>
+        <div class="hero-meta"><div><strong>10</strong><span>روايات مختارة</span></div><i></i><div><strong>عربي</strong><span>محتوى أدبي</span></div><i></i><div><strong>بلا تعقيد</strong><span>تصفح سهل</span></div></div>
+      </div>
+      <div class="hero-art" aria-label="كتب للقراءة">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="floating-note">اقرأ<br>واكتشف</div>
+        <div class="book-stack">
+          <div class="book book-back"><span>حكايات<br>لا تنتهي</span><small>روايتي</small></div>
+          <div class="book book-mid"><span>بين<br>السطر<br>والسطر</span><small>مكتبة عربية</small></div>
+          <div class="book book-front"><div class="book-symbol">✦</div><span>عالم<br>من الخيال</span><small>روايتي</small></div>
+        </div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div><div class="spark spark-three">✦</div>
+      </div>
+    </section>
+
+    <section class="library-section" id="library">
+      <div class="section-heading">
+        <div><div class="eyebrow muted">اختر حكايتك التالية</div><h2>من رفوف <em>روايتي</em></h2><p>مجموعة مختارة من الروايات العربية المشوقة.</p></div>
+        <div class="library-count"><span id="visibleCount">10</span> روايات في المكتبة</div>
+      </div>
+      <div class="tools-row">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="ابحث عن رواية أو كاتب..." autocomplete="off"><kbd>بحث</kbd></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="الكل">الكل</button>
+          <button class="filter" data-filter="خيال">خيال</button>
+          <button class="filter" data-filter="غموض">غموض</button>
+          <button class="filter" data-filter="اجتماعي">اجتماعي</button>
+          <button class="filter" data-filter="رومانسي">رومانسي</button>
+        </div>
+      </div>
+      <div class="book-grid" id="bookGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>لم نعثر على رواية بهذا الاسم</h3><p>جرّب كلمة أخرى أو اختر تصنيفًا مختلفًا.</p><button id="resetSearch">عرض كل الروايات</button></div>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-mark">“</span>
+      <p>القراءة تمنحنا حياةً أخرى، دون أن نغادر أماكننا.</p>
+      <span class="quote-caption">— من روح المكتبة</span>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-icon">ر</div><div><div class="eyebrow muted">أهلًا بك في روايتي</div><h2>مكتبة صغيرة، <em>وعوالم كبيرة.</em></h2><p>صُمّم «روايتي» ليكون مكانًا بسيطًا لاكتشاف الروايات العربية. أضف ما تحب إلى مفضلتك، وابحث حسب العنوان أو الكاتب أو نوع الرواية.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">ر</span><span>روايتي</span></a><span>© <span id="year"></span> روايتي — صُنع بحب لعشّاق القراءة</span><a href="#home">العودة للأعلى ↑</a></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <article class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="إغلاق">×</button>
+      <div class="detail-cover" id="modalCover"></div>
+      <div class="detail-content"><div class="detail-tag" id="modalGenre"></div><h2 id="modalTitle"></h2><p class="detail-author" id="modalAuthor"></p><p id="modalDescription"></p><div class="detail-actions"><button class="primary-btn" id="modalFavorite">♡ أضف إلى المفضلة</button><a class="secondary-btn" id="legalSearch" target="_blank" rel="noopener">ابحث عن نسخة قانونية ↗</a></div><small class="copyright-note">هذا الموقع دليل تعريفي. النص الكامل للرواية غير مستضاف هنا احترامًا لحقوق المؤلف والناشر.</small></div>
+    </article>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
